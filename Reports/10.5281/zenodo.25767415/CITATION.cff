@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this report, please cite it as below."
+title: "State of World Models 2027: What Changed, What Works and What Is Still Open"
+authors:
+  - family-names: GRENAT
+    given-names: Bernard
+type: report
+abstract: >-
+  A practical landscape report on world model definitions, taxonomy, nine model
+  profiles, benchmarks, evidence, use cases, methodology, and open challenges.
+version: "1.0"
+date-released: 2027-01-02
+license: CC-BY-4.0
+doi: 10.5281/zenodo.25767415
+url: https://world-models.io/reports/state-of-world-models-2027/
