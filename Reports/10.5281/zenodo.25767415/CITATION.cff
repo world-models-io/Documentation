@@ -9,7 +9,7 @@ abstract: >-
   A practical landscape report on world model definitions, taxonomy, nine model
   profiles, benchmarks, evidence, use cases, methodology, and open challenges.
 version: "1.0"
-date-released: 2027-01-02
+date-released: 2026-12-29
 license: CC-BY-4.0
 doi: 10.5281/zenodo.25767415
 url: https://world-models.io/reports/state-of-world-models-2027/

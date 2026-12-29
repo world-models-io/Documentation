@@ -1,7 +1,7 @@
 # State of World Models 2027
 
 Version: 1.0  
-Publication date: 2 January 2027  
+Publication date: 29 December 2026  
 Author and editor: Bernard GRENAT  
 Publisher: world-models.io  
 License: CC BY 4.0  
